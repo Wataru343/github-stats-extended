@@ -28,7 +28,6 @@ async function main(): Promise<void> {
   const result = await topLangs(
     {
       username: values.username,
-      show_icons: "true",
       theme: "dark",
       layout: "compact",
       langs_count: "8",

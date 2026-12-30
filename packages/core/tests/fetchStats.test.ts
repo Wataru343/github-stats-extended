@@ -55,7 +55,6 @@ const user_stats: QueryUser<UserInfoQuery> = {
   repositoryDiscussions: { totalCount: 10 },
   repositoryDiscussionComments: { totalCount: 40 },
   repositories: {
-    totalCount: 3,
     nodes: [
       { name: "test-repo-1", stargazerCount: 100 },
       { name: "test-repo-2", stargazerCount: 100 },
@@ -93,7 +92,6 @@ const data_without_pull_requests: GraphQLBody<UserInfoQuery> = {
 };
 
 const repo_page: RepoStarsFragment["repositories"] = {
-  totalCount: 2,
   nodes: [
     { name: "test-repo-4", stargazerCount: 50 },
     { name: "test-repo-5", stargazerCount: 50 },
@@ -134,7 +132,6 @@ const data_repo_zero_stars: GraphQLBody<UserReposQuery> = {
   data: {
     user: {
       repositories: {
-        totalCount: 5,
         nodes: [
           { name: "test-repo-1", stargazerCount: 100 },
           { name: "test-repo-2", stargazerCount: 100 },
@@ -314,7 +311,6 @@ const expectedStats = (
     prs: 300,
     reviews: 50,
     issues: 200,
-    repos: 5,
     stars: 300,
     followers: 100,
     ...rankOverrides,

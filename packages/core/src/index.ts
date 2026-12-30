@@ -13,7 +13,7 @@ export { clampValue } from "./common/ops.js";
 export { dateDiff } from "./common/date.js";
 
 export { logger } from "./common/log.js";
-export { request } from "./common/http.js";
+export { rateLimitFetcher } from "./fetchers/rate-limit.js";
 
 export type { ApiResult } from "./api/api-result.js";
 export type { ContributionTotals } from "./fetchers/types.js";
@@ -25,6 +25,7 @@ export { default as topLangs } from "./api/top-langs.js";
 export { default as wakatime } from "./api/wakatime.js";
 
 export { getConfig, loadConfigFromEnv } from "./common/config.js";
+export type { Config } from "./common/config.js";
 
 export { themes } from "./themes/index.js";
 export type { ThemeName } from "./themes/index.js";

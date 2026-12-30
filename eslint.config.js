@@ -127,7 +127,7 @@ export default defineConfig(
     },
   },
   {
-    files: ["**/*.{d.ts,ts,tsx}"],
+    files: ["**/*.{d.ts,ts,mts,tsx}"],
     extends: [tseslint.configs.strictTypeChecked, tseslint.configs.stylistic],
     rules: {
       "@typescript-eslint/array-type": ["error", { default: "generic" }],
@@ -163,14 +163,6 @@ export default defineConfig(
     languageOptions: {
       parserOptions: {
         projectService: true,
-      },
-    },
-  },
-  {
-    files: ["apps/backend/**/*.{js}"],
-    languageOptions: {
-      globals: {
-        ...globals.node,
       },
     },
   },
